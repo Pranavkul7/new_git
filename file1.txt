@@ -1,1 +1,2 @@
  Hi this is git practice
+this is commit 2
